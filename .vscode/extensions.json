@@ -1,0 +1,14 @@
+{
+  "recommendations": [
+    "ms-python.python",
+    "ms-python.black-formatter",
+    "ms-python.flake8",
+    "ms-toolsai.jupyter",
+    "ms-toolsai.jupyter-keymap",
+    "streetsidesoftware.code-spell-checker",
+    "eamodio.gitlens",
+    "github.vscode-pull-request-github",
+    "mechatroner.rainbow-csv",
+    "GrapeCity.gc-excelviewer"
+  ]
+}
